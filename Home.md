@@ -4,9 +4,9 @@ This Wiki provides information about the technical side of the project, how thin
 
 Table of Contents:
 1. Flask
-    1. Setup
-    2. Configuration
-    3. Logging
+    1. [Setup](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Setup)
+    2. [Configuration](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Configuration)
+    3. [Logging](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Logging)
     4. REST Endpoints
     5. Major Flask Modules
         1. Broadsoft
