@@ -26,8 +26,8 @@ In order to use the project, a python virtual environment must be created in ord
 
 The dependencies that are being used for the project are listed below:
 
-**requests**- For sending HTTP requests
-**flask** - to run the flask server
-**flask_restful** - to create REST endpoints
-**flask-jwt-extended** - to create tokens for user authentication
+**requests**- For sending HTTP requests <br/>
+**flask** - to run the flask server <br/>
+**flask_restful** - to create REST endpoints <br/>
+**flask-jwt-extended** - to create tokens for user authentication <br/>
 **PyYaml** - for configuration of Flask
