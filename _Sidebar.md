@@ -1,6 +1,6 @@
 1. Flask
     1. [Setup](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Setup)
-    2. Configuration
+    2. [Configuration](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Configuration)
     3. Logging
     4. REST Endpoints
     5. Major Flask Modules
