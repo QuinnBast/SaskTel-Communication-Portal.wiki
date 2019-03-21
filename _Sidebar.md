@@ -1,5 +1,5 @@
 1. Flask
-    1. Setup
+    1. [Setup](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Setup)
     2. Configuration
     3. Logging
     4. REST Endpoints
