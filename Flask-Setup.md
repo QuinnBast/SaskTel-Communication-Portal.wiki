@@ -31,3 +31,24 @@ The dependencies that are being used for the project are listed below:
 **flask_restful** - to create REST endpoints <br/>
 **flask-jwt-extended** - to create tokens for user authentication <br/>
 **PyYaml** - for configuration of Flask
+
+
+### Step 3 - Change Configuration files
+1. Within the project navigate to the `/REST/config/ProductionConfig.py` file.
+2. [Generate a secret key](https://passwordsgenerator.net/) of any length and change the JWT_SECRET_KEY field.
+3. Navigate to the `/REST/config/Config.py` file.
+4. Ensure the configuration settings within the general config file are appropriate. 
+
+[Click here For more information on configuration.](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Configuration)
+
+### Step 4 - Running the Flask Server
+
+##### Option 1: Via PyCharm (for development only!)
+The flask server can be run inside of PyCharm to start a local web server where your content can be served from flask.
+###### With PyCharm Professional: 
+In order to do this, create a new run configuration in PyCharm in the top right and add a new `flask server` run configuration.
+Set the `target` to `REST.server` and ensure you are using python 3.6 or above. Once configured click `apply`. Run the server with the play button.
+###### With PyCharm Community:
+At the bottom of PyCharm, open the terminal. Ensure you are in the `SaskTel-Communication-Portal` directory. Set the flask environment with the command `set FLASK_APP=REST/server.py`. This tells flask where the root file of the server is located. Run the server from the terminal by executing `flask run`
+###### With WSGI Server:
+TODO - write information on how to configure for apache2 and wsgi.
