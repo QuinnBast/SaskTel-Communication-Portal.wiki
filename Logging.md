@@ -1,6 +1,6 @@
 # Logging
 
-When a flask server begins, it has the capability to log messages to the console as well as log messages to a log file. Configuring the built-in Flask logging system is extremely complex to configure the smallest change, however, this guide should provide an example of how to make changes to the logging system if needed.
+When a flask server begins, it has the capability to log messages to the console as well as log messages to a log file. Configuring the built-in Flask logging system is extremely complex to configure the smallest change, however, this guide should provide an example of how to make changes to the logging system if needed. If more information is needed, view the [Flask logging documentation](http://flask.pocoo.org/docs/1.0/logging/).
 
 ## Setting the logging file
 Flask logging is done through a Yaml configuration file. [This configuration file](https://github.com/QuinnBast/SaskTel-Communication-Portal/blob/master/REST/logs/logging.conf) handles logging for not only log files, but also logging to the console as well as log formats. In order to change the default log file, you will need to find the `handlers.file.filename` Yaml configuration. Changing the filepath in this location will change what file is used as the log file.
