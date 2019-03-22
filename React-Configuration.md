@@ -34,7 +34,7 @@ By adding more file extensions to the `test: [/\.bmp$/, /\.gif$/, /\.jpe?g$/, /\
 
 ### Changing sounds
 
-Sounds that are produced on the website are generated from the [AudioController](https://github.com/QuinnBast/SaskTel-Communication-Portal/blob/RTCNewUi/frontend/js/comps/AudioController.jsx) file. This file allows audio to be played/paused from anywhere on the page. The following audio files are present: <br/>
+Sounds that are produced on the website are generated from the [AudioController](https://github.com/QuinnBast/SaskTel-Communication-Portal/blob/master/frontend/js/comps/AudioController.jsx) file. This file allows audio to be played/paused from anywhere on the page. The following audio files are present: <br/>
 **tone_click** - a phone hangup 'click' noise.<br/>
 **tone_0** - a phone when dialing 0<br/>
 **tone_1** - a phone when dialing 1<br/>
@@ -56,7 +56,7 @@ In order to replace these files:
 #### If .ogg files are used
 Simply replace the file using the same name. The new file will be used instead of the original
 #### If other file extensions are used:
-See the section on **Configuring url-loader for different file types** above. Once this has been completed, add the new files to the `assets` folder. Change the `import` statements in the [AudioController](https://github.com/QuinnBast/SaskTel-Communication-Portal/blob/RTCNewUi/frontend/js/comps/AudioController.jsx) file to reference the new files that have been added. By changing the imports, the new tones should play. <br/>
+See the section on **Configuring url-loader for different file types** above. Once this has been completed, add the new files to the `assets` folder. Change the `import` statements in the [AudioController](https://github.com/QuinnBast/SaskTel-Communication-Portal/blob/master/frontend/js/comps/AudioController.jsx) file to reference the new files that have been added. By changing the imports, the new tones should play. <br/>
 If the old tones will still be used, add a new `import` statement and import the audio file. In the `play(toneName, looped){...}` function, add a `case` statement to the switch which will generate a new audio for the file you have added. When you want your audio to play, use `AudioController.play('MyAudioName`, shouldAudioLoop);`. Most sounds are generated in the [Sip module](https://github.com/QuinnBast/SaskTel-Communication-Portal/blob/master/frontend/js/comps/Sip.jsx)
 
 # <a name="sip"/>SIP Configuration
