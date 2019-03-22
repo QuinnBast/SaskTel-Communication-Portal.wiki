@@ -10,7 +10,7 @@
         3. User
 2. React
     1. [Setup](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/React-Setup)
-    2. Configuration
+    2. [Configuration](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/React-Configuration)
     3. React Globals
         1. Auth
         2. Broadsoft
