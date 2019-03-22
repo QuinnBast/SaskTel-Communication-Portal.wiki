@@ -1,3 +1,4 @@
+0. [Introduction] (https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki)
 1. Flask
     1. [Setup](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Setup)
     2. [Configuration](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Configuration)
