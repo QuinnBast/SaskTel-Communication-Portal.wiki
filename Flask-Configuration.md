@@ -18,7 +18,7 @@ The [Config.py](https://github.com/QuinnBast/SaskTel-Communication-Portal/blob/m
 |**logging_level**|How much information is output to the log files?<br/>**flaskLog.DEBUG** - Send all messages to the log.<br/>**flaskLog.INFO** - Send everything but debug messages (Reccommended).<br/>**flaskLog.WARNING** - Log all messages except Debug and Info messages.<br/>**flaskLog.ERROR** - Only log error and critical messages.<br/>**flaskLog.CRITICAL** - Only log critical messages.|flaskLog.INFO|
 |**verbose**|If the Flask server outputs any information to the console.|True/False|
 |**logging_level**|How much information is output to the console?<br/>**flaskLog.DEBUG** - Send all messages to the console.<br/>**flaskLog.INFO** - Send everything but debug messages (Reccommended).<br/>**flaskLog.WARNING** - Output all messages except Debug and Info messages.<br/>**flaskLog.ERROR** - Only output error and critical messages.<br/>**flaskLog.CRITICAL** - Only output critical messages.|flaskLog.INFO|
-|**broadsoft_uri**|The base url that will be accessed when sending API requests|http://google.com/api/v2.0/|
+|**broadsoft_uri**|The base url that will be accessed when sending API requests|http://reqres.in/api/login|
 |**JWT_COOKIE_CSRF_PROTECT**|If tokens are protected with CSRF protection|True/False|
 |**JWT_TOKEN_LOCATION**|Where to look for a JWT when processing a request. The options are 'headers', 'cookies', 'query_string', or 'json'. You can pass in a sequence or a set to check more then one location, such as: ('headers', 'cookies').|['cookies']|
 |**JWT_EXPIRATION_DELTA**|The time to keep a JWT Token alive for before expiring a user's token. Must be a Python datetime.timeDelta object.|datetime.timedelta(hours=2)|
