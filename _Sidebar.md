@@ -9,7 +9,7 @@
         2. Proxy
         3. User
 2. React
-    1. Setup
+    1. [Setup](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/React-Setup)
     2. Configuration
     3. React Globals
         1. Auth
