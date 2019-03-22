@@ -67,7 +67,7 @@ The SIP configuration file has the following configuration options:
 
 | Configuration Name | Description | Example |
 | --- | --- | --- |
-|**domain**|The domain name of the SIP connection|"yourDomain.com:optionalPort"|
+|**domain**|The domain name of the SIP connection|"domain.com:port"|
 |**authorization_user_uri**|The domain that is appended to the end of a user's username when authenticating with the user agent. Usually the same as the domain, however, it could be different.|"authDomain.com"|
 |**password**|The password to access the SIP connection|"yourPassword"|
 |**websocketsServer**|The web socket server to enable an RTC connection to take place.|"wss://domain:port"|
