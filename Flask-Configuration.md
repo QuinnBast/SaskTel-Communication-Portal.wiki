@@ -30,7 +30,7 @@ Running the project in a development server poses less threats and may also requ
 | Configuration Name | Explanation | Example |
 |---|---|---|
 |**JWT_COOKIE_SECURE**|If JWT tokens have to be sent over an HTTPS connection.|True|
-|**JWT_SECRET_KEY**|The secret key which is used to encrypt JWT data into the token. This should be kept private for a production server. [Generate a secret key here.](https://passwordsgenerator.net/)|"LongStringThatNobodyCanGuess."|
+|**JWT_SECRET_KEY**|The secret key which is used to encrypt JWT data into the token. This should be kept private for a production server. [Generate a secret key here.](https://passwordsgenerator.net/)|"SecretKey"|
 |**environment**|What Flask server environment to use|'Dev'|
 
 ## <a name="prod"></a>Production Configuration Settings
@@ -39,4 +39,4 @@ Running the project in a production setting requires a stricter set of security 
 | Configuration Name | Explanation | Example |
 |---|---|---|
 |**JWT_COOKIE_SECURE**|If JWT tokens have to be sent over an HTTPS connection.|True|
-|**JWT_SECRET_KEY**|The secret key which is used to encrypt JWT data into the token. This should be kept private for a production server. [Generate a secret key here.](https://passwordsgenerator.net/)|"LongStringThatNobodyCanGuess."|
+|**JWT_SECRET_KEY**|The secret key which is used to encrypt JWT data into the token. This should be kept private for a production server. [Generate a secret key here.](https://passwordsgenerator.net/)|"SecretKey"|
