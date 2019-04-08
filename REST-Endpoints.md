@@ -4,6 +4,7 @@
 ## /rest/login
 
 Allows the user to login to the application. This endpoint returns a JWT and CSRF token which the user can send back on future requests to validate themselves.
+
 | Parameter Name | Type | Description | Example |
 | --- | --- | --- | --- |
 | username | String | The user's username to login with. | SampleUser123 |
