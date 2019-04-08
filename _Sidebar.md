@@ -12,7 +12,7 @@
     1. [Setup](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/React-Setup)
     2. [Configuration](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/React-Configuration)
     3. React Globals
-        1. Auth
+        1. [Auth](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontned---Auth)
         2. Broadsoft
         3. XmlParse
     4. Major React Components
