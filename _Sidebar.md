@@ -14,7 +14,7 @@
     3. React Globals
         1. [Auth](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontned---Auth)
         2. [Broadsoft](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontned---Broadsoft)
-        3. XmlParse
+        3. [XmlParse](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---XmlParse)
         4. InfoMessage
     4. Major React Components
         1. CarouselManager
