@@ -15,7 +15,7 @@
         1. [Auth](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---Auth)
         2. [Broadsoft](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---Broadsoft)
         3. [XmlParse](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---XmlParse)
-        4. InfoMessage
+        4. [InfoMessage](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---InfoMessage)
     4. Major React Components
         1. CarouselManager
         2. ServiceFactory
