@@ -6,7 +6,7 @@
     4. [REST Endpoints](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/REST-Endpoints)
     5. Major Flask Modules
         1. [Broadsoft](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Component---Broadsoft)
-        2. Proxy
+        2. [Proxy](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Component---Proxy)
         3. User
 2. React
     1. [Setup](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/React-Setup)
