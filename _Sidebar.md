@@ -12,8 +12,8 @@
     1. [Setup](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/React-Setup)
     2. [Configuration](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/React-Configuration)
     3. React Globals
-        1. [Auth](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontned---Auth)
-        2. [Broadsoft](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontned---Broadsoft)
+        1. [Auth](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---Auth)
+        2. [Broadsoft](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---Broadsoft)
         3. [XmlParse](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---XmlParse)
         4. InfoMessage
     4. Major React Components
