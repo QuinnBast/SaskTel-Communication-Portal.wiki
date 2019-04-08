@@ -3,7 +3,7 @@
     1. [Setup](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Setup)
     2. [Configuration](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Configuration)
     3. [Logging](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Logging)
-    4. REST Endpoints
+    4. [REST Endpoints](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/REST-Endpoints)
     5. Major Flask Modules
         1. Broadsoft
         2. Proxy
