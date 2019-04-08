@@ -7,7 +7,7 @@
     5. Major Flask Modules
         1. [Broadsoft](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Component---Broadsoft)
         2. [Proxy](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Component---Proxy)
-        3. User
+        3. [User](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Flask-Component---User)
 2. React
     1. [Setup](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/React-Setup)
     2. [Configuration](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/React-Configuration)
