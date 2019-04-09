@@ -20,7 +20,7 @@
         1. CarouselManager
         2. ServiceFactory
         3. XmlEditable
-        4. Sip
+        4. [Sip](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Sip)
 3. Common Tasks
     1. Parsing Xml
     2. Sending requests
