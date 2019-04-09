@@ -66,7 +66,7 @@ if(this.session.direction === "outgoing"){
             }
 ```
 
-On and Incoming call, the following must be moved out side of newRTCSession: 
+On an Incoming call, the following must be moved out side of newRTCSession: 
 ```jsx
 session.connection.addEventListener('addstream', (event) =>{
                     let callStream = $("#callStream").get(0);
