@@ -17,10 +17,8 @@
         3. [XmlParse](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---XmlParse)
         4. [InfoMessage](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---InfoMessage)
     4. Major React Components
-        1. CarouselManager
-        2. ServiceFactory
-        3. XmlEditable
-        4. [Sip](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Sip)
+        1. [ServiceFactory](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---Service-Factory)
+        2. [Sip](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Sip)
 3. Common Tasks
     1. Parsing Xml
     2. Sending requests
