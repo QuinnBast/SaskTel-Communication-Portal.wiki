@@ -19,7 +19,3 @@
     4. Major React Components
         1. [ServiceFactory](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Frontend---Service-Factory)
         2. [Sip](https://github.com/QuinnBast/SaskTel-Communication-Portal/wiki/Sip)
-3. Common Tasks
-    1. Parsing Xml
-    2. Sending requests
-    3. RTC-SIP Calling
