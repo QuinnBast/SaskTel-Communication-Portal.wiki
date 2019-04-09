@@ -1,5 +1,5 @@
 # Sip Component
-The [Sip.jsx](https://github.com/QuinnBast/SaskTel-Communication-Portal/blob/master/frontend/js/comps/Sip.jsx) file is a self-contained Sip phone emulator utilizing the life-cycle of the JsSip libary. It has the functionalities to send outgoing calls, and receive calls. If the recipient is in a call, it currently declines the incoming call. The component has three key states. 
+The [Sip.jsx](https://github.com/QuinnBast/SaskTel-Communication-Portal/blob/master/frontend/js/comps/Sip.jsx) file is a self-contained Sip phone emulator utilizing the life-cycle of the [JsSip libary](https://jssip.net/). It has the functionalities to send outgoing calls, and receive calls. If the recipient is in a call, it currently declines the incoming call. The component has three key states. 
 ## Available 
 In the available state, the user is open to send and receive calls. The ability to make a phone call is locked to a 10 digit phone number currently, but this can be modified to allow for long distance and regional calling. 
 ## In Call
