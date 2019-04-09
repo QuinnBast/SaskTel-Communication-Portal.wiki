@@ -37,5 +37,38 @@ For example, an Xml dataset with the following tags would need an additional Xml
 
 ```xml
 <RootElement>
+    <active>true</active>
+    <anotherSetting>anotherValue</anotherSetting>
 </RootElement>
 ```
+
+Because the Xml Element above contains two parameters, this response would require the 'Edit' button to be configured by adding XmlEditable elements. This service could be configured as shown below:
+
+```js
+<Service hasEdit
+    hasToggle
+    activePath={["RootElement", "active"]}
+    name={"Service Name"}
+    uri={"/someUri"}
+    onEdit={onEdit}
+    tooltip={"Tooltip Text"}
+    <XmlEditable name={"Another Setting"}
+        tooltip={"Another setting to change"}
+        type={"string"}
+        XmlLocation={["RootElement", "anotherSetting"]} />
+</Service>
+```
+
+An XmlEditable can be created using the following props outlined below:
+
+| Prop name | Description | Type | Example |
+| --- | --- | --- | --- |
+| name | The name of the setting | String | `"Setting name"` <br/> `"Phone Number"` |
+| tooltip | The text to display when hovering over a tooltip icon. | String | "This service allows you to do things." |
+| type | The type of setting that the XmlLocation points to. This allows configuring different types of configurations to ensure validation. The possible types are: "bool", "range", "phone", "number", "string". | oneOf(["bool", "range", "phone", "number", "string"]) | "string" <br/> "range" <br/> "phone" |
+| range | Required parameter only if the "range" type is selected. This prop defines the minimum and maximum range that can be selected for the value. | Array | [min, max] <br/> [1, 20] <br/> [0, 10] |
+| XmlLocation | The location of the Xml tag in the response. | Array | ["RootElement", "someSetting"] |
+| parent | This option should not be configured and is set after the parent <Service> tag is created. | | |
+| locked | If the option can be changed by the user. If the `locked` prop is passed, the component will not be able to be changed. | Boolean | true/false |
+| hideTitle | Prevents the `name` prop from being displayed for the setting. Only used if the name is somehow irrelevant. | Boolean | true/false |
+| linkedKey | In a key-value pair, the linkedKey prop is passed in to determine the 'key' of the element. This allows sending updates for key-value paris. | Any | 2, "2", "someKey", ... |
